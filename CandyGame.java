@@ -1,0 +1,43 @@
+import java.util.Arrays;
+
+public class CandyGame {
+    /**
+     * Postcondition: Returns true if all the values in arr
+     * are equal and false otherwise
+     */
+    public static boolean allEqual(int[] arr) {
+
+        
+        return true;
+    }
+
+    /**
+     * Postcondition: Plays one round of the candy game 
+     * according to the rules
+     */
+    public static void doRound(int[] arr) {
+        
+    }
+
+    public static void main(String[] args) {
+
+        // Example starting amounts.
+        // Students may change these or the teacher can assign sets.
+        int[] candies = {4, 1, 7, 2, 6};
+        // int[] candies = {15, 12, 9, 11, 0, 250};
+
+        int rounds = 0;
+
+        // Loop until all students have identical candy counts
+        System.out.println("Starting array:\n" + Arrays.toString(candies) + "\nRounds:");
+        while (!allEqual(candies)) {
+            doRound(candies);
+            System.out.println(Arrays.toString(candies));
+            rounds++;
+       
+        }
+
+        // Print total rounds
+        System.out.println("Total rounds: " + rounds);
+    }
+}
